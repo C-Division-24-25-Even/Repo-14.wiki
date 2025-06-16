@@ -1,4 +1,4 @@
-➡️**QUESTION AND ANSWERS**
+➡️ **QUESTION AND ANSWERS**
 | Questions | Answers | Objective | Function | Constraint |
 |-----------|---------|-----------|-----------|------------|
 | 1. Cargo Bot should be automatic or semi-automatic? | Semiautomatic | ✅ |  |  |
@@ -16,9 +16,14 @@
 | 13. Should it load and transport the box in a safer and stable way? | Yes It should load and transport in a safe and stable way | ✅ |  |  |
 | 14. What is the time allocated to complete the production of this bot? | 3 Months |  |  | ✅ |
 
-➡️**PROBLEM DEFINITION - VERSION 1.1**  
-We intend to Design a Cargo Bot which is Semiautomatic, works on DC current and is operated through App whose interface is smooth and user-friendly, The body Bot must be made of durable material which requires less maintenance and can load and transport the Boxes in a safe and stable way.  
-➡️**VERSION 1.2**  
+➡️ **PROBLEM DEFINITION - VERSION 1.1**  
+
+We intend to Design a Cargo Bot which is Semiautomatic, works on DC current and is operated through App whose interface is smooth and user-friendly, The body Bot must be made of durable material which requires less maintenance and can load and transport the Boxes in a safe and stable way. 
+ 
+➡️ **VERSION 1.2**  
+
 We intend to Design a Cargo Bot which is Semi automatic, works on DC current and is operated through App whose interface is smooth and user-friendly, The body Bot must be made of durable material which requires less Maintenance and can load and transport the Boxes in a safe and stable way. The Cargo Bot must be able to load and transport 50-100 grams of weight per set, the dimensions of the Bot must not exceed 3.375 Cubic ft and the Bot must be prepared within the budget of 4000rs and under three months.  
-➡️**VERSION 1.3**  
+
+➡️ **VERSION 1.3**  
+
 We intend to Design a Cargo Bot which is Semiautomatic, works on DC current and is operated through web whose interface is smooth and user-friendly. The body of the bot must be made of durable material which requires less maintenance and can load and transport the Boxes in a safe and stable way. The Cargo Bot must be able to load and transport 50-100 grams of weight per set, the dimensions of the Bot must not exceed 3.375 Cubic ft and the Bot must be prepared within the budget of 4000rs and under three months. The Cargo Bot must be able to Load, Unload and Transport and must indicate when the box is loaded and unloaded  
