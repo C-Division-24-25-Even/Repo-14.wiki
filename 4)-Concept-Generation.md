@@ -29,22 +29,22 @@
 
 ➡️ SOME DIFFERENT DESIGNs:  
 
-PALLET JACK TRANSPORTER:  
+Pallet Jack Transporter:  
 
 ![PL](https://github.com/user-attachments/assets/65b93c35-a0d0-44e8-bbd6-c58e2123baf8)  
 
-**Claw Crane and Transporter**:  
+Claw Crane and Transporter:   
 
 ![WhatsApp Image 2025-06-16 at 3 01 48 PM](https://github.com/user-attachments/assets/145041c3-6ec3-48f6-8a36-6a66da56ee58)
 
 
-**Robotic Arm and Transporter**:  
+Robotic Arm and Transporter:  
 
  
 ![WhatsApp Image 2025-06-16 at 3 02 10 PM](https://github.com/user-attachments/assets/727713c5-b053-4805-ad3e-db2930048b76)
  
 
-**  
+Scissor Lift, Rack n pinion and Conveyor Belt:    
 
 ![Screenshot 2025-06-16 234143](https://github.com/user-attachments/assets/58551ee7-b434-4e45-b0d3-743befdc1269)
 
