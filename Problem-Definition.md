@@ -22,13 +22,3 @@ We intend to Design a Cargo Bot which is Semiautomatic, works on DC current and 
 We intend to Design a Cargo Bot which is Semi automatic, works on DC current and is operated through App whose interface is smooth and user-friendly, The body Bot must be made of durable material which requires less Maintenance and can load and transport the Boxes in a safe and stable way. The Cargo Bot must be able to load and transport 50-100 grams of weight per set, the dimensions of the Bot must not exceed 3.375 Cubic ft and the Bot must be prepared within the budget of 4000rs and under three months.  
 ➡️**VERSION 1.3**  
 We intend to Design a Cargo Bot which is Semiautomatic, works on DC current and is operated through web whose interface is smooth and user-friendly. The body of the bot must be made of durable material which requires less maintenance and can load and transport the Boxes in a safe and stable way. The Cargo Bot must be able to load and transport 50-100 grams of weight per set, the dimensions of the Bot must not exceed 3.375 Cubic ft and the Bot must be prepared within the budget of 4000rs and under three months. The Cargo Bot must be able to Load, Unload and Transport and must indicate when the box is loaded and unloaded  
-➡️**IDENTIFYING THE FUNCTIONS**  
-| SI.no | Functions | 
-|---|-------------|
-| 1 | The box must be lifted by the Scissor Lift before loading |
-| 2 | The box must be sensed before pushing |
-| 3 | The pusher must push the box on to the Conveyor Belt |
-| 4 | The bot must indicate once the box is loaded |
-| 5 | The Conveyor Belt must transport the box |
-| 6 | The box must be unloaded at the end of the Conveyor Belt |
-| 7 | The bot must indicate once the box is unloaded |
