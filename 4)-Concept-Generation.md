@@ -44,6 +44,9 @@ PALLET JACK TRANSPORTER:
 ![WhatsApp Image 2025-06-16 at 3 02 10 PM](https://github.com/user-attachments/assets/727713c5-b053-4805-ad3e-db2930048b76)
  
 
+**  
+
+![Screenshot 2025-06-16 234143](https://github.com/user-attachments/assets/58551ee7-b434-4e45-b0d3-743befdc1269)
 
 
 
