@@ -26,6 +26,17 @@
 | 4     | Number of boxes to be handled    | The robot must be capable of transferring multiple boxes.                   |
 | 5     | Materials to be used             | Materials should be durable, lightweight, and safe for industrial use.      |  
 
+➡️ **Identifying Clients Objective**  
+
+| #  | Objective                                      | Requirement                                                                 |
+|----|------------------------------------------------|-----------------------------------------------------------------------------|
+| 1  | **Operation Mode**                            | The Cargo Bot should be semiautomatic.                                     |
+| 2  | **Power Source**                              | It must operate through DC current.                                        |
+| 3  | **Material Durability**                       | It should be made of durable material.                                     |
+| 4  | **Control Method**                            | It must be operated through a user-friendly app.                            |
+| 5  | **Maintenance**                               | The bot should require minimal maintenance.                                |
+| 6  | **Safety & Stability**                        | It must load/transport boxes safely and stably.                            |
+
 ➡️ **PROBLEM DEFINITION - VERSION 1.1**  
 
 We intend to Design a Cargo Bot which is Semiautomatic, works on DC current and is operated through App whose interface is smooth and user-friendly, The body Bot must be made of durable material which requires less maintenance and can load and transport the Boxes in a safe and stable way.  
