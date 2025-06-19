@@ -28,11 +28,28 @@
 
 ➡️ **PROBLEM DEFINITION - VERSION 1.1**  
 
-We intend to Design a Cargo Bot which is Semiautomatic, works on DC current and is operated through App whose interface is smooth and user-friendly, The body Bot must be made of durable material which requires less maintenance and can load and transport the Boxes in a safe and stable way. 
- 
+We intend to Design a Cargo Bot which is Semiautomatic, works on DC current and is operated through App whose interface is smooth and user-friendly, The body Bot must be made of durable material which requires less maintenance and can load and transport the Boxes in a safe and stable way.  
+
+➡️ **IDENTIFY CONSTRAINTS**  
+
+| #  | Constraint Category       | Requirement                              |
+|----|---------------------------|------------------------------------------|
+| 1  | **Size Limit**           | Bot volume must not exceed 3.375 ft³     |
+| 2  | **Weight Capacity**      | Must transport 50-100g loads reliably    |
+| 3  | **Cost**    | Maximum Budget of RS. 4000   |  
+
 ➡️ **VERSION 1.2**  
 
 We intend to Design a Cargo Bot which is Semi automatic, works on DC current and is operated through App whose interface is smooth and user-friendly, The body Bot must be made of durable material which requires less Maintenance and can load and transport the Boxes in a safe and stable way. The Cargo Bot must be able to load and transport 50-100 grams of weight per set, the dimensions of the Bot must not exceed 3.375 Cubic ft and the Bot must be prepared within the budget of 4000rs and under three months.  
+
+➡️ **ESTABLISH FUNCTIONS**
+
+| #  | Function                          | Description                                                                 |
+|----|-----------------------------------|-----------------------------------------------------------------------------|
+| 1  | **Lift Box with Scissor Lift**    | The scissor lift elevates the box to the correct height for loading.        |
+| 2  | **Push Box onto Conveyor Belt**   | The pusher mechanism transfers the box from the lift to the conveyor belt. |
+| 3  | **Conveyor Belt Transport**      | The conveyor belt moves the box toward the unloading zone.                 |
+| 4  | **Unload Box at Endpoint**       | The box is automatically unloaded at the end of the conveyor belt.         |  
 
 ➡️ **VERSION 1.3**  
 
