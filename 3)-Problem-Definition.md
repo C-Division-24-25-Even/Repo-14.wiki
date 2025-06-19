@@ -16,6 +16,16 @@
 | 13. Should it load and transport the box in a safer and stable way? | Yes It should load and transport in a safe and stable way | ✅ |  |  |
 | 14. What is the time allocated to complete the production of this bot? | 3 Months |  |  | ✅ |
 
+➡️ **BASIC SURVEY AND REQUIREMENTS**  
+
+| Sl.No | Observation from Survey         | Requirements                                                                 |
+|-------|----------------------------------|------------------------------------------------------------------------------|
+| 1     | Functionality of the bot         | The bot should be easy to maneuver for efficient box transfer.              |
+| 2     | Interface                        | The control interface must be simple and intuitive for quick operation.     |
+| 3     | Cost                             | The bot should be built cost-effectively while maintaining functionality.   |
+| 4     | Number of boxes to be handled    | The robot must be capable of transferring multiple boxes.                   |
+| 5     | Materials to be used             | Materials should be durable, lightweight, and safe for industrial use.      |  
+
 ➡️ **PROBLEM DEFINITION - VERSION 1.1**  
 
 We intend to Design a Cargo Bot which is Semiautomatic, works on DC current and is operated through App whose interface is smooth and user-friendly, The body Bot must be made of durable material which requires less maintenance and can load and transport the Boxes in a safe and stable way. 
